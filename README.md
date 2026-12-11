@@ -1,14 +1,35 @@
-# CostEstimater — estimador de costos de software (HTML y CSS)
+<div align="center">
+
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="CostEstimater" width="100%"/>
+</a>
+
+<br/>
+
+![HTML5](https://img.shields.io/badge/HTML5-0369A1?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-responsive_·_animaciones-0369A1?style=for-the-badge&logo=css&logoColor=white)
+![Font Awesome](https://img.shields.io/badge/Font_Awesome-iconos-0369A1?style=for-the-badge&logo=fontawesome&logoColor=white)
+![Validación](https://img.shields.io/badge/validación-HTML_nativa-0369A1?style=for-the-badge)
+
+**Estimador de costos de software hecho solo con HTML y CSS.**<br/>
+Cuatro pantallas y un formulario con validación nativa.
+
+[El problema](#el-problema) ·
+[Tecnologías](#tecnologías) ·
+[Funciones clave](#funciones-clave) ·
+[Evidencias](#evidencias) ·
+[Instalación y uso](#instalación-y-uso) ·
+[Aprendizajes](#aprendizajes)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Sitio web de 4 pantallas, hecho solo con **HTML5** y **CSS3**, que presenta un estimador de costos para proyectos de software. Recorre la bienvenida, un cuestionario de plataforma, el desglose de costos por fase y un formulario de contacto. Es un ejercicio de maquetación: los costos son de ejemplo y no hay lógica de cálculo.
 
 Este repositorio es la **versión entregada como examen**. Parte del proyecto desarrollado en [`ProyectoHTMLCSS`](https://github.com/Eidan210/ProyectoHTMLCSS), donde está el historial con ramas y pull requests, y rehace el formulario de contacto con **validación nativa de HTML** (`required`) y estilos `:valid`/`:invalid`.
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-responsive_·_animaciones-1572B6?style=flat-square&logo=css&logoColor=white)
-![Font Awesome](https://img.shields.io/badge/Font_Awesome-iconos-528DD7?style=flat-square&logo=fontawesome&logoColor=white)
-![Validación](https://img.shields.io/badge/validación-HTML_nativa-2E7D32?style=flat-square)
-![Último commit](https://img.shields.io/github/last-commit/Eidan210/Examenhtml?style=flat-square&label=último%20commit)
 
 ![Pantalla de bienvenida de CostEstimater](docs/inicio.webp)
 
@@ -68,6 +89,7 @@ Examenhtml/
 - **Validar formularios sin JavaScript:** atributos `required` y pseudoclases `:valid`/`:invalid` para dar retroalimentación inmediata.
 - **Partir de una base y adaptarla** a nuevos requisitos sin perder el diseño original.
 
----
-
-Desarrollado por **Eidan Alexander Carreño** ([@Eidan210](https://github.com/Eidan210)) · Campuslands.
+<div align="center">
+<br/>
+<sub>Desarrollado por <b>Eidan Alexander Carreño</b> (<a href="https://github.com/Eidan210">@Eidan210</a>) · Campuslands · <a href="https://eidan210.github.io/portafolio-junior/">Ver mi portafolio</a></sub>
+</div>
