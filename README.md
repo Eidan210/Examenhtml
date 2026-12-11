@@ -33,6 +33,8 @@ Este repositorio es la **versión entregada como examen**. Parte del proyecto de
 
 ![Pantalla de bienvenida de CostEstimater](docs/inicio.webp)
 
+<img src="docs/assets/flow.svg" alt="Bienvenida, cuestionario, costos y contacto" width="100%"/>
+
 ## El problema
 
 Quien quiere encargar un software no sabe cuánto puede costar ni en qué se va el presupuesto. El reto era maquetar, solo con HTML y CSS, un flujo claro que guíe al usuario paso a paso y muestre un presupuesto desglosado y comprensible, adaptado a móvil y a escritorio.
@@ -48,18 +50,24 @@ Quien quiere encargar un software no sabe cuánto puede costar ni en qué se va 
 
 ## Funciones clave
 
+<img src="docs/assets/features.svg" alt="Bienvenida, cuestionario, costos y contacto" width="100%"/>
+
+<details>
+<summary><b>Ver todas las funciones</b></summary>
+
 - **Bienvenida** con propuesta de valor, llamada a la acción y tarjetas de beneficios.
 - **Cuestionario de plataforma** (Web, Android, iOS) con tarjetas seleccionables marcadas solo con CSS, sin JavaScript.
 - **Desglose de costos:** total estimado, barras de porcentaje por fase (diseño, frontend, backend y pruebas) y tabla de horas y precios.
 - **Contacto con validación nativa:** campos obligatorios agrupados en `fieldset`, que el navegador valida y que se pintan en verde o rojo según sean válidos. Incluye resumen y recursos.
 - **Responsive y animado:** se adapta a móvil y escritorio, con animaciones de entrada y efectos *hover*.
 
+</details>
+
 ## Evidencias
 
 | Cuestionario | Desglose de costos | Contacto |
 | :---: | :---: | :---: |
 | ![Cuestionario de plataforma](docs/cuestionario.webp) | ![Desglose de costos por fase](docs/costos.webp) | ![Formulario de contacto](docs/resumen.webp) |
-
 
 ## Instalación y uso
 
